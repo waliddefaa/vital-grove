@@ -1,0 +1,10 @@
+# Keep personal data and test exports off GitHub
+*.pdf
+*.ics
+*.json
+*.csv
+*.xlsx
+*.log
+.DS_Store
+node_modules/
+.env*
