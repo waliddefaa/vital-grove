@@ -1,6 +1,12 @@
 # Vital Grove
 
-A personal journal for blood pressure and blood sugar. Log a reading in a few taps, see how it changes over time, and bring a PDF to your next appointment.
+Vital Grove is a free browser-based journal for tracking blood pressure, pulse, and blood sugar at home. It keeps readings in a timeline, draws trend charts, and turns a selected date range into a printable PDF for a doctor.
+
+## Why Vital Grove was made
+
+A number on its own leaves questions. Was the reading taken before breakfast or after a meal? Which arm was used? Had medication already been taken?
+
+Vital Grove was built to make those details easy to capture while they’re still fresh. On a busy day, you can save just the numbers. When it’s time for an appointment, you can share the readings and their context in the language your doctor prefers.
 
 **[Open Vital Grove](https://waliddefaa.github.io/vital-grove/)** · No account or installation required
 
