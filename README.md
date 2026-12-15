@@ -12,10 +12,14 @@ Vital Grove was built to make those details easy to capture while they’re stil
 
 ## Getting started
 
-1. **Record a reading.** Choose blood pressure or blood sugar on the home screen. Check the units, enter the numbers, and save. The date and time are filled in for you.
-2. **Add context when it matters.** Open **More details** to record things like which arm you used, what you ate, or when you took medication.
-3. **Review your history.** Filter by date or reading type. Tap any entry to correct it.
-4. **Prepare a report.** Choose a date range and select English, French, or Arabic. You can leave out personal notes and preview each page before saving or sharing the PDF. The report language is independent of the app language.
+New journals open in **Simple Mode** with three large buttons and larger text. If you already use Vital Grove, you can turn it on in **Settings**. Both layouts use the same readings.
+
+1. **Record a reading.** For blood pressure, copy SYS, DIA and the optional pulse (PUL) from the monitor. The keypad moves on after three digits. Tap **Next** for a shorter number. For blood sugar, check that the unit matches your meter.
+2. **Add context.** The date and time are filled in for you. Tap the time to change it. Open **More details** to record which arm you used, what you ate, or when you took medication.
+3. **Check the saved numbers.** Tap **Correct reading** to fix a mistake. You can also edit earlier entries under **View past readings**.
+4. **Prepare a report.** Tap **Prepare doctor’s report** to create a PDF. Review it before saving or sharing. Nothing is sent automatically.
+
+To set up future reports, choose **Change report options**, select a period, reading type and language, then tap **Save as my report settings**. Choose English, French or Arabic independently of the app language. You can exclude personal notes. Custom dates apply to one report only.
 
 For reminders when the journal is closed, use the bell icon and import the calendar file once.
 
