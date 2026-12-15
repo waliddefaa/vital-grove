@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 136 136">
+
+<defs>
+<radialGradient id="aqua" cx=".22" cy=".26" r=".9"><stop stop-color="#99ecff"/><stop offset=".42" stop-color="#53ccff"/><stop offset=".8" stop-color="#2584f8"/><stop offset="1" stop-color="#245ade"/></radialGradient>
+<linearGradient id="glisten" x2=".25" y2="1"><stop stop-color="white" stop-opacity=".97"/><stop offset="1" stop-color="white" stop-opacity=".04"/></linearGradient>
+</defs>
+<path d="M68 5C64 5 60 12 57 16C46 31 22 56 22 78A46 46 0 1 0 114 78C114 57 91 31 79 16C75 10 72 5 68 5Z" fill="url(#aqua)"/>
+<path d="M68 14Q51 56 28 76Q31 56 68 14" fill="url(#glisten)"/>
+<path d="M36 83Q38 101 57 108" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="6.5"/>
+<path d="M72 117Q101 106 107 79Q111 106 72 117" fill="#fff" opacity=".47"/>
+</svg>

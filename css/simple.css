@@ -1,0 +1,209 @@
+/* Large, touch-friendly home and guided entry */
+.simple body{padding-bottom:env(safe-area-inset-bottom)}
+.simple .tools .round,.simple .modalHead .round{width:44px;height:44px}
+.simple .homeBack{padding:10px 8px;font-size:1.05rem;color:var(--accent);min-height:48px;gap:3px}
+.simple main{max-width:1056px}
+.simple .topInner .brand{letter-spacing:-.035em}
+.simple .add,.simple .primary,.simple .soft{min-height:53px}
+.simple #toast{bottom:max(25px,env(safe-area-inset-bottom))}
+.simple .welcome{min-height:170px}
+.easyGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:23px}
+.rpt{--tint:#16af90;--color:var(--mint)}
+.easyAction{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:23px;justify-content:flex-start;align-items:center;text-align:center;padding:33px 17px 29px;min-height:285px;border:1px solid color-mix(in srgb,var(--tint) 21%,var(--panel));border-radius:27px;background:linear-gradient(165deg,color-mix(in srgb,var(--tint) 10%,var(--panel)),var(--panel) 84%);box-shadow:var(--shadow);isolation:isolate}
+.easyAction .orb{width:130px;height:130px}
+.easyAction .art{width:77%}
+.easyLabel{display:grid;gap:9px;max-width:100%;min-width:0}
+.easyLabel strong{font-size:1.22rem;line-height:1.22;letter-spacing:-.027em;text-wrap:balance}
+.easyLabel strong:lang(ar){letter-spacing:0;line-height:1.47}
+.easyLabel>span{font-size:.88rem;font-weight:490;color:var(--sub);line-height:1.4}
+.easyLabel .lastValue{font-variant-numeric:tabular-nums}
+.easyLabel bdi[dir=ltr]{font-weight:620;color:var(--ink);white-space:nowrap}
+.easyLabel small{display:inline;color:inherit;font-size:.79rem}
+.easyAction>.icon{display:none;color:var(--color)}
+.easyLinks{display:flex;justify-content:center;align-items:center;gap:12px 42px;margin-top:21px;flex-wrap:wrap}
+.easyLinks .link{min-height:48px;gap:9px;padding:5px}
+.easyLinks .link:last-child{color:var(--sub)}
+@media(hover:hover){.easyAction:hover{transform:translateY(-4px);box-shadow:0 10px 28px #14213f0e}.easyAction:hover .orb{transform:scale(1.04)}.padKey:hover{background:var(--line)}}
+.modeBlock{border-radius:20px;background:color-mix(in srgb,var(--accent) 8%,var(--panel));padding:9px 16px 16px}
+.modeBlock .switch{font-size:1.08rem;font-weight:665}
+.modeBlock p,.prefGroup p{font-size:.87rem}
+.prefGroup{border-block:1px solid var(--line);padding:19px 0;gap:12px}
+.prefGroup p{margin-top:-7px}
+.prefGroup .switch{font-size:.87rem}
+.simple .entrySheet .modalHead{padding:11px 19px}
+.simple .entrySheet .modalHead h2{font-size:1.12rem}
+.simple .entrySheet .badge{width:40px;height:40px}
+dialog.guided{width:min(480px,100%);max-height:96vh;max-height:96dvh}
+.guided .modalBody{padding:14px 20px 0}
+.guided .stack{gap:12px}
+.guided .match{font-size:.89rem;text-align:center;line-height:1.25}
+.meter{display:grid;gap:4px;border:1px solid var(--line);background:var(--bg);border-radius:22px;padding:6px}
+.meterLine{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(80px,28%) 49px;gap:7px;padding:4px 9px;border-radius:15px;border:2px solid transparent;cursor:text;transition:background-color .2s,border-color .2s}
+.meterText{display:grid;line-height:1.18;gap:2px;min-width:0}
+.meterText bdi{font-size:.93rem;letter-spacing:.015em;font-weight:760;text-align:start}
+[dir=rtl] .meterText bdi{text-align:right}
+.meterText span,.meterUnit{font-size:.77rem;color:var(--sub);font-weight:480}
+.meterLine input,.sugarMeter input{width:100%;padding:0 4px;font-variant-numeric:tabular-nums;font-size:1.7rem;font-weight:680;text-align:center;font-family:Arial,sans-serif;line-height:1.15;min-height:43px;outline:none;border:0;border-radius:9px;color:var(--ink);caret-color:var(--accent);background:transparent}
+.meterLine.editing,.sugarMeter .editing input{border-color:var(--accent);background:var(--panel);box-shadow:0 1px 5px #0e437005}
+.editing .meterText bdi,.meterLine.editing input{color:var(--accent)}
+.meterLine:has(input[aria-invalid=true]),.sugarMeter input[aria-invalid=true]{border-color:var(--rose)}
+.meterLine input::placeholder,.sugarMeter input::placeholder{color:var(--sub);opacity:.62}
+.meterLine input::selection,.sugarMeter input::selection{background:color-mix(in srgb,var(--accent) 21%,transparent)}
+.sugarMeter{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:11px;align-items:end}
+.sugarMeter label{gap:4px}
+.sugarMeter input,.sugarMeter select{min-height:60px;text-align:center}
+.sugarMeter input{border:2px solid var(--line);border-radius:15px;background:var(--bg);font-size:1.55rem}
+.sugarMeter select{font-size:1.04rem;padding-inline:4px;direction:ltr}
+.pad{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px;user-select:none;-webkit-user-select:none}
+.padKey{background:var(--wash);color:var(--ink);font-size:1.38rem;font-variant-numeric:tabular-nums;font-weight:565;min-height:clamp(47px,6.6dvh,63px);border:1px solid var(--line);border-radius:15px;box-shadow:0 1.5px 0 var(--line);transition:transform .2s var(--ease),background-color .18s}
+.padKey:active{background:color-mix(in srgb,var(--accent) 19%,var(--wash));transform:scale(.94);box-shadow:none}
+.functionKey{font-size:.88rem;color:var(--accent);gap:3px}
+.pad .functionKey .i-next{transform:none}
+[lang=ar] .pad .functionKey{flex-direction:row-reverse}
+[lang=ar] .pad .functionKey .i-next{transform:scaleX(-1)}
+.padKey[data-a="key:point"]{font-size:1.75rem}
+.guided .chips{margin-top:6px;gap:7px}
+.guided .chips label{flex:auto;text-align:center}
+.guided .chips span{font-size:.84rem;padding:10px 9px;min-height:44px}
+.guided details{border-bottom:none}
+.guided summary{min-height:46px;font-size:.93rem}
+.guided .whenBox{margin-bottom:-11px}
+.guided .whenBox summary{color:var(--sub);font-size:.87rem;font-weight:520}
+.guided .whenBox .i-edit{color:var(--accent)}
+.guided .whenBox .line{gap:8px}
+.guided .sticky{border-top:1px solid var(--line);padding-bottom:max(14px,env(safe-area-inset-bottom))}
+.guided .danger{min-height:44px;padding:10px}
+.guided [aria-invalid=true]{scroll-margin-block:95px}
+.guided #err{margin-bottom:10px}
+.receiptDialog{width:min(430px,100%)}
+.receiptDialog .modalHead{border:0;padding-bottom:0}
+.receiptDialog .modalHead h2{font-size:1.08rem;color:var(--sub)}
+.receipt{display:grid;justify-items:center;text-align:center;gap:10px}
+.receipt .primary{margin-top:15px}
+.successMark{height:87px;width:87px;border-radius:50%;display:grid;place-items:center;color:white;background:linear-gradient(150deg,#35cd8f,#078954);box-shadow:0 0 0 9px color-mix(in srgb,#16b872 12%,transparent);margin:10px auto 16px;animation:stampIn .55s var(--ease)}
+.successMark svg{stroke-width:2.9;stroke-dasharray:28;animation:markIn .45s .12s var(--ease) backwards}
+@keyframes stampIn{0%{transform:scale(.5);opacity:0}64%{transform:scale(1.07)}100%{transform:scale(1)}}
+@keyframes markIn{from{stroke-dashoffset:28}to{stroke-dashoffset:0}}
+.savedNumber{font-size:2.15rem;font-weight:690;letter-spacing:-.03em;line-height:1.2;font-variant-numeric:tabular-nums}
+.savedNumber small{display:inline;letter-spacing:0;font-size:1.03rem}
+.quickDialog{width:min(610px,100%);max-height:96dvh}
+.quickDialog .modalHead{padding-block:11px}
+.quickDialog .modalBody{padding:12px 18px 0}
+.quickInfo{text-align:center;line-height:1.38;font-size:.9rem;margin-bottom:12px}
+.quickCanvas{background:var(--bg);border-radius:13px;padding:9px}
+.quickCanvas canvas{display:block;max-width:100%;width:auto;height:auto;max-height:52dvh;margin:0 auto;box-shadow:0 2px 8px #1231}
+.quickWrap .pager{margin:4px auto}
+.quickBar{position:sticky;bottom:0;background:var(--panel);padding:9px 0 max(8px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+#quickFile{display:flex;gap:10px;align-items:center;min-height:53px;justify-content:center;flex-wrap:wrap}
+#quickFile button{flex:auto}
+.working{display:flex;align-items:center;gap:10px;color:var(--accent)}
+.working:before{content:'';width:20px;height:20px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--accent);animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.emptyQuick{text-align:center;justify-items:center}
+@media(max-width:960px){.easyGrid{gap:14px}.easyAction{min-height:255px;padding:23px 13px}.easyAction .orb{height:108px;width:108px}.easyLabel strong{font-size:1.1rem}.easyLabel .lastValue span{display:block;font-size:.79rem}}
+@media(max-width:860px){.simple #top{position:sticky;background:var(--panel)}.simple .welcome{min-height:150px}}
+@media(max-width:740px){
+ .simple main,.simple .container{width:min(92%,540px)}
+ .simple .welcome{min-height:129px;border-radius:23px;aspect-ratio:auto}
+ .simple .topInner{height:66px}
+ .easyGrid{grid-template-columns:minmax(0,1fr);gap:13px;margin-top:15px}
+ .easyAction{min-height:123px;padding:17px 4.5% 17px 6.3%;flex-direction:row;justify-content:flex-start;gap:5.5%;text-align:start;border-radius:23px;background:linear-gradient(110deg,color-mix(in srgb,var(--tint) 11%,var(--panel)),var(--panel))}
+ [dir=rtl] .easyAction{padding-inline:6.3% 4.5%;background:linear-gradient(250deg,color-mix(in srgb,var(--tint) 11%,var(--panel)),var(--panel))}
+ .easyAction>.icon{display:block;margin-inline-start:auto}
+ .easyAction .orb{width:24%;height:auto;max-width:102px}
+ .easyAction .orb i{width:7px;height:7px}.easyAction .orb b{width:5px;height:5px}
+ .easyLabel{gap:5px}
+ .easyLabel strong{font-size:1.16rem;letter-spacing:-.025em;text-wrap:pretty}
+ .easyLabel .lastValue span{display:inline}
+ .easyLabel>span{font-size:.81rem}
+ .easyLinks{gap:0;flex-direction:column;margin:13px 0 0}
+ .easyLinks .link{min-height:49px}
+ .simple footer{padding-top:13px}
+}
+.shortMeal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center;gap:10px;font-size:.83rem}
+.shortMeal select{min-height:44px;padding:8px 4px;font-size:max(.87rem,16px)}
+@media(max-height:655px) and (max-width:740px){
+ .simple .welcome{min-height:96px}
+ .simple .topInner{height:58px}
+ .simple .intro{padding-block:11px}
+ .simple main{padding-top:10px}
+ .easyGrid{gap:9px;margin-top:10px}
+ .easyAction{min-height:98px;padding-block:10px}
+ .easyLabel{gap:2px}
+ .simple .intro p{font-size:.775rem;margin-top:4px}
+ .simple .welcome .scene>img{width:max(100%,468px)}
+ .guided .sugarMeter label{font-size:.81rem}
+ .guided .sugarMeter input,.guided .sugarMeter select{min-height:48px}
+}
+@media(max-height:600px){.guided .meterLine input{min-height:37px}.guided .whenBox{margin-bottom:-6px}.guided .modalHead .badge{width:33px;height:33px}.simple .entrySheet .modalHead{padding-block:4px!important}}
+@media(max-height:480px) and (orientation:landscape){.guided .sticky{position:static}.guided .modalHead{position:static}.quickBar{position:static}}
+.simple .reportGrid .line:has([data-a=pdf]){flex-wrap:wrap}
+.simple .reportGrid .line:has([data-a=pdf]) button{flex:auto}
+.easyLabel .lastValue span{display:block}
+.lastValue>span+span{margin-top:2px}
+.simple .intro p{text-wrap:balance}
+.simple .sectionTitle .link{white-space:nowrap}
+.guided .chips label{cursor:pointer}
+.simple .tools button:focus-visible{outline-offset:0}
+@media(max-width:420px){.easyLabel .lastValue{font-size:.78rem}.easyLabel .lastValue small{font-size:.73rem}.easyLabel>span,.easyLabel strong{text-wrap:balance}}
+@media(max-width:500px){
+ .guided .modalBody{padding:12px 15px 0}
+ .guided .stack{gap:10px}
+ .simple .entrySheet .modalHead{padding:9px 14px}
+ .simple .topInner .brand{font-size:1.04rem}
+ .simple .tools .round{width:42px}
+ .simple .intro h1{font-size:clamp(1.36rem,6.2vw,1.68rem)}
+ .simple .intro p{font-size:.8rem}
+ .simple .intro{width:68%;padding:16px 5%}
+ .simple .remStrip .line{gap:6px}
+ .simple .remStrip button{padding-inline:10px}
+ .guided .match{font-size:.82rem}
+ .guided summary{font-size:.9rem}
+ .pad{gap:7px}
+ .meterLine{padding-inline:7px}
+ .quickBar button{padding-inline:12px}
+}
+@media(max-width:380px){
+ .simple .brand .logo{width:31px;height:31px}
+ .simple .topInner{gap:4px}
+ .simple .topInner .brand{font-size:.94rem;gap:6px}
+ .simple .tools .round{width:39px}
+ .easyAction{min-height:108px;gap:5%;padding-block:14px}
+ .easyLabel strong{font-size:1.04rem}
+ .easyLabel>span{font-size:.78rem}
+ .easyAction>.icon{width:19px}
+ .guided .modalBody{padding:10px 11px 0}
+ .meterLine{grid-template-columns:minmax(0,1fr) 68px 44px;gap:4px;padding-inline:5px}
+ .meterText span,.meterUnit{font-size:.71rem}
+ .meterText bdi{font-size:.87rem}
+ .guided .chips span{font-size:.77rem;padding-inline:6px}
+ .guided .functionKey{font-size:.77rem}
+ .guided .functionKey svg.i-next{width:15px}
+ .simple .entrySheet .modalHead h2{font-size:1.02rem;gap:8px}
+ .sugarMeter input{font-size:1.27rem}
+}
+@media(max-height:775px){
+ dialog.guided{max-height:100dvh}
+ .guided .match{display:none}
+ .guided .stack{gap:8px}
+ .guided .modalHead{padding-block:6px!important}
+ .meterLine{padding-block:1px}
+ .meter{padding-block:3px;gap:1px}
+ .meterLine input{min-height:39px}
+ .padKey{min-height:46px}
+ .guided .sticky{padding-top:6px}
+ .guided .whenBox{margin-bottom:-7px}
+ .guided .chips span{padding-block:8px}
+}
+@media(max-height:645px){
+ .guided .modalBody{padding-top:7px}
+ .guided .stack{gap:6px}
+ .guided .sticky button{min-height:45px}
+ .guided .sticky{padding-bottom:7px}
+ .guided .sticky:has(.danger){position:static}
+ .guided .whenBox{margin-bottom:-5px}
+ .guided summary{min-height:43px}
+ .padKey{min-height:44px}
+ .pad{row-gap:5px}
+ .guided .match{display:none}
+}
