@@ -1,5 +1,5 @@
 // Cache only the application shell. Journal data never passes through this worker.
-const version='vital-grove-3ffcb349a99c12';
+const version='vital-grove-467dca7ff2d1d2';
 const home=new URL('./',self.location.href).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(version);
